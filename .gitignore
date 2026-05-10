@@ -1,0 +1,14 @@
+# Build output
+build/
+.gradle/
+out/
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
